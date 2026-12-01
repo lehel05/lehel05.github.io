@@ -1,0 +1,17 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Viz 2",
+  "width": "container",
+  "data": {"values": [
+    {"month": "Jan", "a": 30, "b": 20}, {"month": "Feb", "a": 45, "b": 25},
+    {"month": "Mar", "a": 60, "b": 40}, {"month": "Apr", "a": 50, "b": 55},
+    {"month": "May", "a": 70, "b": 60}, {"month": "Jun", "a": 85, "b": 75}
+  ]},
+  "transform": [{"fold": ["a", "b"], "as": ["series", "value"]}],
+  "mark": "line",
+  "encoding": {
+    "x": {"field": "month", "type": "ordinal"},
+    "y": {"field": "value", "type": "quantitative"},
+    "color": {"field": "series", "type": "nominal"}
+  }
+}

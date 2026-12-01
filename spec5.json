@@ -1,0 +1,15 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Viz 5",
+  "width": "container",
+  "data": {"values": [
+    {"day": 1, "v": 5}, {"day": 2, "v": 8}, {"day": 3, "v": 6},
+    {"day": 4, "v": 12}, {"day": 5, "v": 15}, {"day": 6, "v": 11},
+    {"day": 7, "v": 18}
+  ]},
+  "mark": "area",
+  "encoding": {
+    "x": {"field": "day", "type": "quantitative"},
+    "y": {"field": "v", "type": "quantitative"}
+  }
+}

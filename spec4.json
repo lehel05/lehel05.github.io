@@ -1,0 +1,14 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Viz 4",
+  "width": "container",
+  "data": {"values": [
+    {"cat": "Tech", "share": 40}, {"cat": "Health", "share": 25},
+    {"cat": "Finance", "share": 20}, {"cat": "Other", "share": 15}
+  ]},
+  "mark": {"type": "arc", "innerRadius": 50},
+  "encoding": {
+    "theta": {"field": "share", "type": "quantitative"},
+    "color": {"field": "cat", "type": "nominal"}
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Viz 3",
+  "width": "container",
+  "data": {"values": [
+    {"x": 10, "y": 20, "g": "G1"}, {"x": 15, "y": 35, "g": "G1"},
+    {"x": 20, "y": 30, "g": "G2"}, {"x": 25, "y": 50, "g": "G2"},
+    {"x": 30, "y": 45, "g": "G3"}, {"x": 35, "y": 60, "g": "G3"}
+  ]},
+  "mark": "point",
+  "encoding": {
+    "x": {"field": "x", "type": "quantitative"},
+    "y": {"field": "y", "type": "quantitative"},
+    "color": {"field": "g", "type": "nominal"}
+  }
+}
