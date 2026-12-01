@@ -1,4 +1,34 @@
-Hello world454
-njj
-
-jsbfk ks
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Vega-Lite Stub</title>
+  <script src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vega-lite@5"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+</head>
+<body>
+  <div id="vis" style="width: 50%;"></div>
+  <script>
+    const spec = {
+      $schema: "https://vega.github.io/schema/vega-lite/v5.json",
+      description: "A simple bar chart.",
+      data: {
+        values: [
+          {category: "A", value: 28},
+          {category: "B", value: 55},
+          {category: "C", value: 43},
+          {category: "D", value: 91}
+        ]
+      },
+      mark: "bar",
+      width: "container",
+      encoding: {
+        x: {field: "category", type: "nominal"},
+        y: {field: "value", type: "quantitative"}
+      }
+    };
+    vegaEmbed("#vis", spec);
+  </script>
+</body>
+</html>
